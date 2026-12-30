@@ -1,0 +1,80 @@
+{
+  "Numerical Methods": [
+    [
+      "Introduction to Numerical Methods for Variational Problems",
+      "https://hplgit.github.io/fem-book/doc/web/index.html"
+    ],
+    [
+      "Finite Difference Computing with PDEs - A Modern Software Approach",
+      "https://hplgit.github.io/fdm-book/doc/web/index.html"
+    ],
+    [
+      "Programming for Computations - A Gentle Introduction to Numerical Simulations with Python or MATLAB/Octave",
+      "https://hplgit.github.io/prog4comp/index.html"
+    ],
+    [
+      "Practical Numerical Methods with Python",
+      "https://github.com/numerical-mooc/numerical-mooc"
+    ],
+    [
+      "Wolfgang Bangerth's Video Lectures",
+      "https://www.math.colostate.edu//~bangerth/videos.html"
+    ],
+    [
+      "Introduction to Numerical Methods for Engineers",
+      "https://www.youtube.com/user/kvyi/playlists"
+    ],
+    [
+      "Introduction to Applied Numerical Computing",
+      "https://www.youtube.com/playlist?list=PL6fjYEpJFi7UMDXtNiaF3eLlOKAM8Lrkf"
+    ]
+  ],
+  "Computational Engineering": [
+    [
+      "CFD Python, 12 Steps to Navier-Stokes",
+      "https://github.com/barbagroup/CFDPython"
+    ],
+    [
+      "Introduction to Computational Science and Engineering",
+      "https://www.youtube.com/playlist?list=PLF706B428FB7BD52C"
+    ],
+    [
+      "MIT computational science and engineering lectures",
+      "https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/video_galleries/video-lectures/"
+    ]
+  ],
+  "Programming Languages": [
+    [
+      "A Very Basic Intro to Scientific Python",
+      "https://hplgit.github.io/bumpy/doc/web/index.html"
+    ],
+    [
+      "How to Think Like a Computer Scientist, Learning with Python 3",
+      "https://openbookproject.net/thinkcs/python/english3e"
+    ],
+    [
+      "How to Think Like a Computer Scientist, C++ Version",
+      "https://greenteapress.com/thinkcpp/index.html"
+    ]
+  ],
+  "Computer Science": [
+    [
+      "Think OS, A Brief Introduction to Operating Systems",
+      "https://greenteapress.com/thinkos/"
+    ],
+    [
+      "Learn Git Branching",
+      "https://learngitbranching.js.org/"
+    ]
+  ],
+  "Machine Learning": [
+    [
+      "Mastering Machine Learning with Python in Six Steps",
+      "https://github.com/mbarzegary/mastering-ml-w-python-in-six-steps"
+    ],
+    [
+      "Introduction to Linear Algebra for Applied Machine Learning with Python",
+      "https://pabloinsente.github.io/intro-linear-algebra"
+    ]
+  ]
+}
