@@ -10,7 +10,7 @@ page('/','Home','Matin Einafshar is an Assistant Professor at Aalborg University
 <div class="eyebrow">Orthopaedic biomechanics</div>
 <h1>Matin<br>Einafshar<span>.</span></h1>
 <p class="role">Assistant Professor at <a href="${profiles['AAU research portal']}">Aalborg University</a></p>
-<p class="lead">I study how bone and implants interact, combining experiments and computational models to design patient-specific medical devices.</p>
+<p class="lead">I study how implants interact with bone. I combine experiments and computer models to design devices for individual patients.</p>
 <div class="actions">${button('/research/','Explore research')}${cv}</div>
 </div>
 <div class="gallery" role="region" aria-label="Interactive implant illustrations">

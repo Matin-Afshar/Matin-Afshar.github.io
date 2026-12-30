@@ -5,7 +5,11 @@ function toggleMenu(open) {
   menu.setAttribute('aria-expanded', open)
   $('header').classList.toggle('open', open)
 }
-menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true')
+menu.onclick = () => {
+  const open=menu.getAttribute('aria-expanded') !== 'true'
+  toggleMenu(open)
+  if(open) $('#nav a').focus()
+}
 function closeTips() {
   for (const btn of all('.hot')) {
     btn.setAttribute('aria-expanded', false)
@@ -23,7 +27,7 @@ document.addEventListener('keydown', e => {
 })
 document.addEventListener('click', e => {
   if (!e.target.closest('.hot,.tip')) closeTips()
-  if (!e.target.closest('header')) toggleMenu(false)
+  if (!e.target.closest('header') || e.target.closest('nav a')) toggleMenu(false)
 })
 for (const btn of all('.hot')) {
   const panel = btn.nextElementSibling
@@ -37,6 +41,10 @@ for (const btn of all('.hot')) {
     btn.setAttribute('aria-expanded', next)
   }
 }
+document.addEventListener('focusin', e => {
+  if (!e.target.closest('header')) toggleMenu(false)
+  if (!e.target.closest('.hot')) closeTips()
+})
 const plates = all('.gallery figure')
 let current = 0
 function showPlate(step) {

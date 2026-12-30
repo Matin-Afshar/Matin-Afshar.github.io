@@ -22,7 +22,7 @@ export const projects=[
   ],papers:['ExVivoModal','ScrewPulloutPrediction','HomogenizedFE','2021PhDThesis']},
   {id:'pelvis',path:'/research/implants/',name:'Patient-specific implants',area:'Medical device design',fig:'Pelvic implant',
   alt:'Conceptual illustration of a custom acetabular component with porous walls and fixation flanges.',
-  tags:[[54,34,'Fixation flange','Screw holes provide attachment points to the remaining bone. Their position matters for surgical access.'],[56,56,'Acetabular cup','The socket receives the head of the hip joint. The surrounding geometry can follow the shape of an individual pelvis.']],
+  tags:[[54,35,'Fixation flange','Screw holes provide attachment points to the remaining bone. Their position matters for surgical access.'],[56,56,'Acetabular cup','The socket receives the head of the hip joint. The surrounding geometry can follow the shape of an individual pelvis.']],
   summary:'How does an implant fit the bone that remains after surgery?',
   overview:'In pelvic reconstruction, the anatomy left after tumour removal shapes the design problem. A custom device has to fit the defect and transfer load to the remaining bone.',
   steps:[
@@ -50,9 +50,9 @@ const methods=[
  ['04','Vibration and acoustics','An impact excites a range of frequencies. I use the sound that follows to investigate how a screw and the surrounding bone move together.']
 ]
 const model=`<section class="band" id="vibration"><div class="wrap lab">
-<div><div class="eyebrow">Interactive model</div><h2>Listen to stiffness</h2>
+<div><div class="eyebrow">Illustrative model</div><h2>Stiffness and vibration</h2>
 <p>A stiffer spring makes the same mass oscillate faster. Adjust the stiffness and compare the time between peaks.</p>
-<p>The graph shows a damped oscillator released from rest. The mass is 1 kg and the damping ratio is 0.06. This is a teaching model with illustrative values.</p></div>
+<p>The curve shows displacement relative to the starting position. One second of motion plays at quarter speed. This example uses a 1 kg mass and a damping ratio of 0.06.</p></div>
 <div class="plot"><div class="heading"><label for="stiffness">Spring stiffness</label><output for="stiffness" id="reading">400 N/m</output></div>
 <input type="range" min="100" max="1600" step="25" value="400" id="stiffness">
 <svg viewBox="0 0 450 210" role="img" aria-label="Spring and mass with a graph of normalized displacement over one second">
